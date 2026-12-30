@@ -34,7 +34,7 @@ sealed class Compass
     /// <summary>
     /// The eight direction names, from north clockwise, each 45 degrees wide and centred on its heading.
     /// </summary>
-    public static readonly string[] Directions = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"];
+    public static readonly string[] Directions = global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? ["С", "СВ", "В", "ЮВ", "Ю", "ЮЗ", "З", "СЗ"] : ["N", "NE", "E", "SE", "S", "SW", "W", "NW"];
 
     /// <summary>
     /// The heading at the last frame, in degrees.

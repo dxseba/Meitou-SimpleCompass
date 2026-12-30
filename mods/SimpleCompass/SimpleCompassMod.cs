@@ -10,6 +10,7 @@ public sealed class SimpleCompassMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var compass = new Compass();
         context.AddFrame(compass.Frame);
         context.AddUi(new CompassUi(compass));
